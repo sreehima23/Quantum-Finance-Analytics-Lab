@@ -1,2 +1,3 @@
 # Quantum-Finance-Analytics-Lab
-Python-based quantitative finance and data analytics projects using NumPy, pandas, 
+Python-based quantitative and quantum finance analytics lab exploring portfolio analysis, risk modeling, automation, and data-driven investment insights using NumPy, pandas, Jupyter Notebook, and Qiskit.
+
